@@ -1,0 +1,106 @@
+{
+ "strip-1": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "strip-2": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "strip-3": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "strip-4": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "strip-5": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "strip-6": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "strip-7": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "strip-8": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ }
+}
