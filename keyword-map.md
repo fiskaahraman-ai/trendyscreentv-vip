@@ -56,3 +56,6 @@ Angle: test first. A viewer who wants proof before paying: free trial on WhatsAp
 ## Home title and brand (owner, Dec 18 2026)
 - Title: TrendyScreen TV & TrendyScreen IPTV: Best IPTV Subscription
 - H1: TrendyScreen TV and TrendyScreen IPTV: the best IPTV subscription for match night; first H2: "TrendyScreen IPTV plans: pick your screens, keep the whole lineup".
+
+## Dec 21 2026 focus keyword fix
+No focus keyword was changed: each one is a phrase people search and reads in a normal sentence ("IPTV on Firestick", "IPTV login failed", "how to set up IPTV"). Placement fixes only: H2, closing section, hero alt, inbound anchors, exact-use count of 4-6 per page. See BEFORE-AFTER.md.

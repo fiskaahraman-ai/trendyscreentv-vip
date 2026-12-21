@@ -7,7 +7,7 @@ export const site = {
   tagline: 'IPTV you can test before you commit',
   whatsapp: '212753936672', // used only inside wa.me links, never shown as text
   published: '2026-12-18',
-  updated: '2026-12-18',
+  updated: '2026-12-21',
   facts: {
     channels: '40,000+',
     vod: '200,000+',

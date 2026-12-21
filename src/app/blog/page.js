@@ -22,7 +22,7 @@ export default function BlogIndex() {
       <JsonLd data={data} />
       <PageHead
         crumbs={crumbs}
-        h1="IPTV tutorials from the TrendyScreen TV support team"
+        h1="IPTV tutorials for match night: test, fix and measure"
         lead="These IPTV tutorials cover three jobs we help with every week: testing a service before you pay, fixing a failed login, and knowing how much internet speed a 4K stream really uses. Each one has a table you can fill in with your own numbers."
       />
       <Section>
@@ -41,9 +41,15 @@ export default function BlogIndex() {
           ))}
         </div>
       </Section>
+      <Section alt>
+        <div className="ts-prose ts-narrow">
+          <h2>How we write our IPTV tutorials</h2>
+          <p>Every one of these IPTV tutorials starts from a question the support team gets on WhatsApp, is worked through on a real device, and ends in a table you can fill in. The first checks a service before you pay, the second fixes a login, and the third sizes your internet line.</p>
+        </div>
+      </Section>
       <CtaBand
         title="A question the tutorials skip?"
-        text="Ask on WhatsApp, or open the setup hub for the steps on your device."
+        text="Ask on WhatsApp, or open the setup hub for the steps on your device. We turn the questions we see most into the next of our IPTV tutorials."
         waText="Hi TrendyScreen TV, I have a question: "
         waLabel="Ask the support team"
         href="/setup/"

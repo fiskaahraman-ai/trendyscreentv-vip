@@ -126,13 +126,13 @@ export default function Home() {
         <SectionHead title="Test it before kick-off, then pick a plan" intro="Four steps from the first message to your first channel, in about a quarter of an hour." />
         <Steps items={steps} />
         <p className="ts-after-cards">
-          {rich('Not sure your TV will run it? The [compatible devices table](/devices/) answers that, and you can [ask for a trial on WhatsApp](wa:trial) in the same minute. Then run the [ten-test trial checklist](/blog/iptv-free-trial-checklist/) on a live match.')}
+          {rich('Not sure your TV will run it? The [IPTV compatible devices table](/devices/) answers that, and you can [ask for a trial on WhatsApp](wa:trial) in the same minute. Then run the [ten-test trial checklist](/blog/iptv-free-trial-checklist/) on a live match.')}
         </p>
       </Section>
 
       <Section>
         <SectionHead
-          title="Which plan fits your match-night crowd?"
+          title="Which plan makes the best IPTV subscription for your crowd?"
           intro="Count only the screens that play at the same moment. Here are three common households with their 12-month price."
         />
         <Table
@@ -140,7 +140,7 @@ export default function Home() {
           head={['Household', 'Screens', '12 months', 'Per month']}
           rows={households}
         />
-        <p>{rich('A fuller breakdown of speed per screen is in the [internet speed guide](/blog/internet-speed-for-4k-iptv/).')}</p>
+        <p>{rich('Choosing the best IPTV subscription is mostly counting screens. A fuller breakdown of speed per screen is in the [internet speed guide](/blog/internet-speed-for-4k-iptv/).')}</p>
       </Section>
 
       <Section alt>
@@ -148,7 +148,7 @@ export default function Home() {
         <div className="ts-devrow">
           {guides.map((x) => (
             <Link key={x.key} className="ts-dev" href={`/setup/iptv-${x.key}/`}>
-              <strong>{x.device}</strong>
+              <strong>IPTV on {x.device}</strong>
               <span>{x.login}</span>
             </Link>
           ))}
@@ -197,7 +197,7 @@ export default function Home() {
 
       <CtaBand
         title="See it on your own screen"
-        text="Ask for a trial login on WhatsApp. Curious who runs it? Read [about TrendyScreen TV](/about/) or the [reseller credits](/reseller/). Something broken? See [what to do when a stream stops](/support/)."
+        text="Ask for a trial login on WhatsApp: the best IPTV subscription is the one that still plays at the final whistle. Curious who runs it? Read [about TrendyScreen TV](/about/) or how to [resell IPTV with credit packages](/reseller/). Something broken? See [IPTV problems and fixes table](/support/)."
         waText={wa.trial}
         waLabel="Test it free first"
       />

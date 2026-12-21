@@ -200,3 +200,21 @@ Generated from the built HTML (links inside <main>, outside <nav>, so navigation
 - Home links to pricing, channels, features, devices, setup hub, all 10 device guides (device tiles), the 3 articles, FAQ, about, reseller and support.
 - Setup hub links to each device guide; each guide links back to the hub, devices, support and pricing.
 - Articles link to trial, pricing, devices, support and each other where it helps; each article receives links from the home page, the blog hub and relevant money pages.
+
+## Dec 21 2026 focus keyword fix: anchors added or reworded (contextual, inside main)
+Every indexable page now has 2+ contextual inbound anchors with its focus keyword or a variant; at most one anchor per target is the exact phrase.
+| Source | Anchor | Target |
+|---|---|---|
+| /pricing/ | best IPTV subscription | / |
+| /faq/, /about/ | TrendyScreen TV | / |
+| /features/, /about/, /devices/, /pricing/ (reworded) | IPTV prices; IPTV subscription cost per plan; every IPTV feature on all plans | /pricing/, /features/ |
+| /features/, /free-trial/, /pricing/ | channel categories of the IPTV lineup; IPTV channel groups and categories; IPTV channel categories on every plan | /channels/ |
+| /home, /pricing/, /faq/, /features/, /channels/ | IPTV compatible devices table; list of IPTV compatible devices | /devices/ |
+| /free-trial/, /contact/, /reseller/ | how to set up IPTV on your device / on their device; how to set up IPTV | /setup/ |
+| / (home), /reseller/, /faq/, /contact/, /support/ related | IPTV problems and fixes table; IPTV problems and quick fixes; IPTV problems and fixes matrix | /support/ |
+| /setup/, /devices/, /faq/, /channels/, /pricing/, /about/ | Ask for a free IPTV trial; free IPTV trial on WhatsApp; free IPTV trial page | /free-trial/ |
+| /, /faq/ | resell IPTV with credit packages; IPTV reseller credits | /reseller/ |
+| /pricing/, /contact/ | IPTV refund and price questions; common IPTV questions on price and trial | /faq/ |
+| /reseller/ | free IPTV trial checklist with ten tests | /blog/iptv-free-trial-checklist/ |
+| /support/, all 10 guides | IPTV login failed check, field by field; IPTV login failed check | /blog/iptv-login-failed/ |
+| /devices/, home cards, /setup/ cards | <device> IPTV guide; IPTV on <device>; <device> IPTV steps | the 10 device guides |

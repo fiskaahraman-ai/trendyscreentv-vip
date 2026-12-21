@@ -26,8 +26,8 @@ export const pages = {
     sections: [
       {
         blocks: [
-          { t: 'h2', x: 'Six groups, one lineup' },
-          { t: 'p', x: 'The 40,000+ figure counts every language and region, so most households will only ever browse a few hundred of them. The player sorts the list into the groups below, and that is where you start.' },
+          { t: 'h2', x: 'Six IPTV channel categories, one lineup' },
+          { t: 'p', x: 'The 40,000+ figure counts every language and region, so most households will only ever browse a few hundred of them. The player sorts the list into the groups below, and that is where you start. The IPTV channel categories stay put while single channels come and go.' },
           {
             t: 'cards', cols: 3,
             items: [
@@ -65,29 +65,29 @@ export const pages = {
         blocks: [
           { t: 'h2', x: 'No channel names on purpose' },
           { t: 'p', x: 'Names change, move between groups and drop out. We would rather you judge the lineup on your own TV, so [ask for a free trial](/free-trial/) and look for the channels you care about before you pay. Once you are happy, the [plans and prices](/pricing/) page shows what each length costs.' },
-          { t: 'p', x: 'Not sure your TV will run the player? The [compatible devices table](/devices/) answers that in one look.' },
+          { t: 'p', x: 'Not sure your TV will run the player? The [IPTV compatible devices table](/devices/) answers that in one look.' },
         ],
       },
     ],
-    cta: { title: 'See the lineup on your own TV', text: 'Ask for a trial login and check your favourite groups before you choose a plan.', waText: 'Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: ', waLabel: 'Test it free first', href: '/pricing/', hrefLabel: 'compare the plans' },
+    cta: { title: 'See the lineup on your own TV', text: 'Ask for a trial login and check your favourite IPTV channel categories before you choose a plan.', waText: 'Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: ', waLabel: 'Test it free first', href: '/pricing/', hrefLabel: 'compare the plans' },
   },
 
   features: {
     meta: 'features',
-    h1: 'IPTV features: what every TrendyScreen TV plan includes',
+    h1: 'IPTV features worth checking before you pay',
     lead: 'Every TrendyScreen TV plan has the same IPTV features, whatever the length or the number of screens: live channels, on-demand films, a TV guide, two login types and help on WhatsApp. The table lists each feature as a fact you can check, and the section after it says plainly what we do not promise.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Features', href: '/features/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'The feature list, as facts' },
+          { t: 'h2', x: 'The IPTV features list, as facts' },
           {
             t: 'table',
             caption: 'Included on every plan',
             head: ['Feature', 'What it means for you', 'Where to check it'],
             rows: [
-              ['40,000+ live channels', 'Sport, movies, series, kids, news and international groups', '[the channel categories](/channels/)'],
+              ['40,000+ live channels', 'Sport, movies, series, kids, news and international groups', '[channel categories of the IPTV lineup](/channels/)'],
               ['200,000+ VOD titles', 'Movies and series you start whenever you like', 'The Movies and Series tabs in the player'],
               ['4K and Full HD', 'The best quality each source provides; 4K needs a fast connection', '[speed needed for 4K IPTV](/blog/internet-speed-for-4k-iptv/)'],
               ['TV guide (EPG)', 'A programme grid for live channels', 'The Guide tab after the first load'],
@@ -102,14 +102,14 @@ export const pages = {
           { t: 'ul', items: [
             'Every channel in 4K: many are Full HD or lower, because that is what the source sends.',
             'A fixed channel list: channels move, so we describe groups instead.',
-            'The same app on every TV: a few Samsung and LG models limit which players you can install, and the [list of compatible devices](/devices/) says so.',
+            'The same app on every TV: a few Samsung and LG models limit which players you can install, and the [list of IPTV compatible devices](/devices/) says so.',
           ] },
           { t: 'h2', x: 'Features that do not change with the plan' },
-          { t: 'p', x: 'The 3, 6 and 12-month plans differ only in length and price, and the screen switch sets how many devices stream together. Nothing is held back from the cheaper plans. The [plan prices](/pricing/) page shows the cost of each combination.' },
+          { t: 'p', x: 'All IPTV features stay the same across the 3, 6 and 12-month plans, which differ only in length and price, and the screen switch sets how many devices stream together. Nothing is held back from the cheaper plans. The [IPTV prices](/pricing/) page shows the cost of each combination.' },
         ],
       },
     ],
-    cta: { title: 'Check the features yourself', text: 'A trial login shows the lineup, the guide and the quality on your own TV.', waText: 'Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: ', waLabel: 'Test it free first', href: '/pricing/', hrefLabel: 'see the prices' },
+    cta: { title: 'Check the features yourself', text: 'A trial login shows the lineup, the guide and the IPTV features on your own TV.', waText: 'Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: ', waLabel: 'Test it free first', href: '/pricing/', hrefLabel: 'see the prices' },
   },
 
   devices: {
@@ -121,12 +121,12 @@ export const pages = {
       {
         alt: false,
         blocks: [
-          { t: 'h2', x: 'Compatibility table' },
+          { t: 'h2', x: 'IPTV compatible devices, with app and login' },
           {
             t: 'table',
             caption: 'Device, app and login',
             head: ['Device', 'How it plays', 'Login', 'Steps', 'Works with a player'],
-            rows: deviceRows.map((r) => [r[0], r[1], r[2], `[${g(r[3]).device} guide](/setup/iptv-${r[3]}/)`, r[4]]),
+            rows: deviceRows.map((r) => [r[0], r[1], r[2], `[${g(r[3]).device} IPTV guide](/setup/iptv-${r[3]}/)`, r[4]]),
           },
           { t: 'p', x: '"Check the model" means that the player apps allowed on the TV depend on its model year and region. Open the TV\'s app store and search before you order, or [message support with the model number](wa:general) and we tell you.' },
         ],
@@ -135,13 +135,13 @@ export const pages = {
         alt: true, narrow: true,
         blocks: [
           { t: 'h2', x: 'How to pick the right screen count' },
-          { t: 'p', x: 'A plan with two screens plays two devices at the same moment, for example the living-room TV and a phone. Devices you own but do not play together do not count. The [plan prices](/pricing/) page lets you switch between one, two and three screens and see the new price.' },
+          { t: 'p', x: 'A plan with two screens plays two devices at the same moment, for example the living-room TV and a phone. Devices you own but do not play together do not count. The [IPTV prices](/pricing/) page lets you switch between one, two and three screens and see the new price.' },
           { t: 'h2', x: 'Not on the list?' },
-          { t: 'p', x: 'Any player that accepts Xtream Codes or an M3U link will work, including some set-top boxes and game consoles. If yours is not above, ask for a [free trial on WhatsApp](/free-trial/) and test it first.' },
+          { t: 'p', x: 'Any player that accepts Xtream Codes or an M3U link will work, including some set-top boxes and game consoles. That is the whole test for IPTV compatible devices. If yours is not above, ask for a [free IPTV trial on WhatsApp](/free-trial/) and test it first.' },
         ],
       },
     ],
-    cta: { title: 'Test your own device', text: 'Tell us the model and we send a trial login in the right format.', waText: 'Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: ', waLabel: 'Test it free first', href: '/setup/', hrefLabel: 'open the setup hub' },
+    cta: { title: 'Test your own device', text: 'Tell us the model and we say whether it is among the IPTV compatible devices, then send a trial login in the right format.', waText: 'Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: ', waLabel: 'Test it free first', href: '/setup/', hrefLabel: 'open the setup hub' },
   },
 
   setup: {
@@ -153,9 +153,9 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Before you start: three things to have' },
+          { t: 'h2', x: 'How to set up IPTV: three things to have first' },
           { t: 'ol', items: [
-            'Your login. It arrives as a server URL, username and password (Xtream Codes), as an M3U link, or as a portal address for a MAG box. No login yet? [Ask for a trial](/free-trial/).',
+            'Your login. It arrives as a server URL, username and password (Xtream Codes), as an M3U link, or as a portal address for a MAG box. No login yet? [Ask for a free IPTV trial](/free-trial/).',
             'A working connection on the device, ideally wired or on 5 GHz Wi-Fi for 4K.',
             'The device\'s own app store signed in, so you can install a player.',
           ] },
@@ -165,7 +165,8 @@ export const pages = {
         alt: true,
         blocks: [
           { t: 'h2', x: 'Choose your device' },
-          { t: 'cards', cols: 2, items: guides.map((x) => ({ title: x.device, body: `${x.login}, on ${x.short.charAt(0).toLowerCase()}${x.short.slice(1)}.`, href: `/setup/iptv-${x.key}/`, linkText: `${x.device} steps` })) },
+          { t: 'p', x: 'Not sure how to set up IPTV on a device that is not listed? Any player that takes Xtream Codes or an M3U link will do, and a message on WhatsApp gets you the right login.' },
+          { t: 'cards', cols: 2, items: guides.map((x) => ({ title: x.device, body: `${x.login}, on ${x.short.charAt(0).toLowerCase()}${x.short.slice(1)}.`, href: `/setup/iptv-${x.key}/`, linkText: `${x.device} IPTV steps` })) },
         ],
       },
       {
@@ -187,7 +188,7 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Stuck on a step?', text: 'Send the device model and the step you reached.', waText: 'Hi TrendyScreen TV, I need help with setup. My device is: ', waLabel: 'Ask for setup help', href: '/devices/', hrefLabel: 'check device compatibility' },
+    cta: { title: 'Stuck on a step?', text: 'Send the device model and the step you reached, and a person on WhatsApp helps with how to set up IPTV on that screen.', waText: 'Hi TrendyScreen TV, I need help with setup. My device is: ', waLabel: 'Ask for setup help', href: '/devices/', hrefLabel: 'check device compatibility' },
   },
 
   support: {
@@ -199,19 +200,19 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Symptom, cause and fix' },
+          { t: 'h2', x: 'The fault matrix: IPTV problems and fixes by symptom' },
           {
             t: 'table',
             caption: 'The fault matrix',
             head: ['What you see', 'Usual cause', 'Do this'],
             rows: [
-              ['Login failed or invalid details', 'A typo, a trailing space, or the wrong login type', 'Retype the server URL, username and password, then follow the [field-by-field login check](/blog/iptv-login-failed/).'],
+              ['Login failed or invalid details', 'A typo, a trailing space, or the wrong login type', 'Retype the server URL, username and password, then follow the [IPTV login failed check, field by field](/blog/iptv-login-failed/).'],
               ['Black screen with sound', 'Player decoding setting', 'Switch the player\'s decoder from hardware to software, or the reverse, in its settings.'],
               ['Channels load but one group is empty', 'The list did not finish loading', 'Refresh the playlist in the player\'s settings and wait a few minutes.'],
               ['Picture freezes every few seconds', 'Weak connection or Wi-Fi congestion', 'Use a cable, or move to 5 GHz Wi-Fi, then compare with [the speed needed for 4K IPTV](/blog/internet-speed-for-4k-iptv/).'],
               ['TV guide is blank', 'Guide not loaded yet or the wrong guide link', 'Wait ten minutes after the first login, then refresh the playlist in the player settings. Check the clock and time zone on the device as well.'],
               ['App says too many connections', 'More screens playing than the plan allows', 'Stop the stream on the other device, or check [which plan covers your screens](/pricing/).'],
-              ['App will not install on the TV', 'Not enough storage or the TV blocks the player', 'Free storage and retry, or check the [compatible devices table](/devices/).'],
+              ['App will not install on the TV', 'Not enough storage or the TV blocks the player', 'Free storage and retry, or check the [IPTV compatible devices table](/devices/).'],
               ['Nothing plays on one TV only', 'That TV\'s network or app', 'Restart the TV, then compare with a phone on the same Wi-Fi.'],
             ],
           },
@@ -221,28 +222,28 @@ export const pages = {
             'What you see, with a photo of the screen if you can.',
             'The time it happened and one channel name that failed.',
           ] },
-          { t: 'p', x: 'A fault that stays unresolved after we have checked it falls under the 5-day refund window described in the [refund policy](/refund-policy/). The [setup guides](/setup/) cover installation problems step by step.' },
+          { t: 'p', x: 'A fault that stays unresolved after we have checked it falls under the 5-day refund window described in the [refund policy](/refund-policy/). Most of the IPTV problems and fixes above need only a restart, a cable or a retyped field. The [setup guides](/setup/) cover installation problems step by step.' },
         ],
       },
     ],
-    cta: { title: 'Message support', text: 'A person reads it, at any hour. Put the symptom and the device in the first line.', waText: 'Hi TrendyScreen TV, my subscription has a problem. What happens is: ', waLabel: 'Report a problem', href: '/faq/', hrefLabel: 'read the common questions' },
+    cta: { title: 'Message support', text: 'A person reads it, at any hour. Put the symptom and the device in the first line; if the IPTV problems and fixes table did not clear it, we take it from there.', waText: 'Hi TrendyScreen TV, my subscription has a problem. What happens is: ', waLabel: 'Report a problem', href: '/faq/', hrefLabel: 'read the common questions' },
   },
 
   'free-trial': {
     meta: 'freeTrial',
-    h1: 'Free IPTV trial: how to get one and what to test in it',
+    h1: 'Free IPTV trial: ask on WhatsApp, then test it on a live match',
     lead: 'A free IPTV trial is available from TrendyScreen TV on request. Message us on WhatsApp with your device and country and we send a login. The checklist below tells you what to test in the first hour, so the trial answers the question you actually have before you pay.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Free trial', href: '/free-trial/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'How to ask' },
+          { t: 'h2', x: 'How to ask for a free IPTV trial' },
           { t: 'ol', items: [
             'Open WhatsApp with the button on this page. The message is written for you.',
             'Add your device (for example "Samsung TV, 2021") and your country.',
             'We reply with the login in the format that device needs.',
-            'Install a player using the [steps for your device](/setup/) and enter the login.',
+            'Install a player using [how to set up IPTV on your device](/setup/) and enter the login.',
           ] },
           { t: 'h2', x: 'The checklist for your trial hour' },
           {
@@ -250,7 +251,7 @@ export const pages = {
             caption: 'What to test, and what a pass looks like',
             head: ['Test', 'How', 'Pass'],
             rows: [
-              ['Your must-have channels', 'Search the groups you care about in the [channel categories](/channels/)', 'They are there and start within a few seconds.'],
+              ['Your must-have channels', 'Search the groups you care about in the [IPTV channel groups and categories](/channels/)', 'They are there and start within a few seconds.'],
               ['Busy-hour streaming', 'Watch a live channel in the evening, not at noon', 'No repeated freezing for ten minutes.'],
               ['Picture quality', 'Pick a channel that lists 4K or Full HD', 'Sharp picture, no constant blocks.'],
               ['The TV guide', 'Open the Guide tab and scroll forward', 'Programmes show times and titles.'],
@@ -260,11 +261,11 @@ export const pages = {
           },
           { t: 'p', x: 'Our longer [IPTV free trial checklist](/blog/iptv-free-trial-checklist/) adds the questions to ask any provider, including us. When you are happy, the [price of each plan](/pricing/) is on one page.' },
           { t: 'h2', x: 'What a trial does not change' },
-          { t: 'p', x: 'The trial runs on the same servers and lineup as a paid plan. If you buy afterwards, the 5-day refund window for unresolved technical faults applies to the paid plan, as set out in the [refund policy](/refund-policy/).' },
+          { t: 'p', x: 'A free IPTV trial runs on the same servers and lineup as a paid plan. If you buy afterwards, the 5-day refund window for unresolved technical faults applies to the paid plan, as set out in the [refund policy](/refund-policy/).' },
         ],
       },
     ],
-    cta: { title: 'Ask for your trial login', text: 'Send your device and country, and we reply with the login.', waText: 'Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: ', waLabel: 'Test it free first', href: '/devices/', hrefLabel: 'check your device first' },
+    cta: { title: 'Ask for your trial login', text: 'Send your device and country, and we reply with the login for your free IPTV trial.', waText: 'Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: ', waLabel: 'Test it free first', href: '/devices/', hrefLabel: 'check your device first' },
   },
 
   reseller: {
@@ -276,7 +277,7 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'How credits are counted' },
+          { t: 'h2', x: 'How IPTV reseller credits are counted' },
           { t: 'p', x: 'A client on one screen for a year costs you 12 credits; on two screens it is 24. Buy credits as a package, then charge your clients whatever price you decide.' },
           {
             t: 'table',
@@ -287,7 +288,7 @@ export const pages = {
               ['600 credits', '$1,999', 'about $3.33'],
             ],
           },
-          { t: 'p', x: 'Ask on WhatsApp for sizes between the two. The cost per credit is the same at both ends, so the package size mostly decides the cash you spend up front.' },
+          { t: 'p', x: 'Ask on WhatsApp for sizes between the two. The cost per credit is the same at both ends, so the package size mostly decides the cash you spend up front on IPTV reseller credits.' },
           { t: 'h2', x: 'A margin worksheet to fill in' },
           {
             t: 'table',
@@ -300,17 +301,17 @@ export const pages = {
               ['Margin', 'Price minus cost', 'Your figure minus $39.96'],
             ],
           },
-          { t: 'p', x: 'Our own retail price for that plan is $69, listed on the [retail pricing page](/pricing/), so your clients can compare. Set your price knowing that.' },
+          { t: 'p', x: 'Our own retail price for that plan is $69, listed on the [IPTV subscription cost per plan](/pricing/), so your clients can compare. Set your price knowing that.' },
           { t: 'h2', x: 'What your clients will need from you' },
           { t: 'ul', items: [
-            'Setup help: send them the [guide for their device](/setup/).',
-            'A trial first: point them to [how the free trial works](/free-trial/).',
-            'A first answer on faults: the [fault matrix](/support/) solves most of them, and we back you up on WhatsApp.',
+            'Setup help: send them [how to set up IPTV on their device](/setup/).',
+            'A trial first: point them to [how the free IPTV trial works](/free-trial/) and the [free IPTV trial checklist with ten tests](/blog/iptv-free-trial-checklist/).',
+            'A first answer on faults: the [IPTV problems and fixes matrix](/support/) solves most of them, and we back you up on WhatsApp.',
           ] },
         ],
       },
     ],
-    cta: { title: 'Talk credit packages', text: 'Give us the number of clients you expect and we recommend a package. New here? Read [who runs TrendyScreen TV](/about/).', waText: 'Hi TrendyScreen TV, please send me the reseller credit packages: ', waLabel: 'Ask about credits', href: '/features/', hrefLabel: 'see what clients get' },
+    cta: { title: 'Talk credit packages', text: 'Give us the number of clients you expect and we recommend a package of IPTV reseller credits. New here? Read [who runs TrendyScreen TV](/about/).', waText: 'Hi TrendyScreen TV, please send me the reseller credit packages: ', waLabel: 'Ask about credits', href: '/features/', hrefLabel: 'see what clients get' },
   },
 
   faq: {
@@ -323,21 +324,21 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Buying and plans' },
+          { t: 'h2', x: 'Common IPTV questions on buying and plans' },
           {
             t: 'faq',
             items: [
               { q: 'How much does it cost?', a: 'Three, six and twelve months cost $35, $49 and $69 on one screen, which brings the year plan to $5.75 a month. Two and three screens are priced on the [pricing page](/pricing/).' },
               { q: 'What is the difference between the plans?', a: 'Only the length and the price. Every plan has the same channels, films, guide and support.' },
               { q: 'How do I pay?', a: 'You order on WhatsApp and we explain the payment steps there. The site itself does not take card details.' },
-              { q: 'Is the name TrendyScreen TV, TrendyScreen IPTV or Trendy Screen TV?', a: 'We write TrendyScreen TV. People also type TrendyScreen IPTV, Trendy Screen TV and TrendyScreenTV, and all of them end up at trendyscreentv.vip.' },
+              { q: 'Is the name TrendyScreen TV, TrendyScreen IPTV or Trendy Screen TV?', a: 'We write [TrendyScreen TV](/). People also type TrendyScreen IPTV, Trendy Screen TV and TrendyScreenTV, and all of them end up at trendyscreentv.vip.' },
             ],
           },
           { t: 'h2', x: 'Trial, screens and quality' },
           {
             t: 'faq',
             items: [
-              { q: 'Can I try it first?', a: 'Yes. Ask on WhatsApp and we send a trial login. The [free trial page](/free-trial/) has a checklist for it.' },
+              { q: 'Can I try it first?', a: 'Yes. Ask on WhatsApp and we send a trial login. The [free IPTV trial page](/free-trial/) has a checklist for it.' },
               { q: 'How many screens can play at once?', a: 'One, two or three, depending on the plan. Count the devices that play at the same time, not the ones you own.' },
               { q: 'Is it really 4K?', a: 'Pictures reach 4K or Full HD when the source supplies that quality. Many channels are lower, and a 4K stream wants a fast line; the [internet speed needed for 4K](/blog/internet-speed-for-4k-iptv/) gives numbers.' },
               { q: 'Which countries is it for?', a: 'The service is aimed at the USA, Canada and Europe.' },
@@ -347,30 +348,31 @@ export const pages = {
           {
             t: 'faq',
             items: [
-              { q: 'Will it work on my TV?', a: 'Most TVs and boxes work with a player app. The [compatible devices table](/devices/) lists each one with its login type.' },
-              { q: 'What is Xtream Codes and what is M3U?', a: 'Two ways to log in to a player. Xtream Codes uses a server URL, username and password; M3U is one playlist link. The [setup hub](/setup/) says which one each player wants.' },
+              { q: 'Will it work on my TV?', a: 'Most TVs and boxes work with a player app. The [IPTV compatible devices table](/devices/) lists each one with its login type.' },
+              { q: 'What is Xtream Codes and what is M3U?', a: 'Two ways to log in to a player. Xtream Codes uses a server URL, username and password; M3U is one playlist link. The [setup hub](/setup/) says which one each player wants and shows how to set up IPTV on each screen.' },
               { q: 'Where do I get the app?', a: 'From your device\'s app store. We send the login, you choose the player. The [guide for your device](/setup/iptv-firestick/) shows an example.' },
             ],
           },
           { t: 'h2', x: 'Problems and refunds' },
+          { t: 'p', x: 'Most common IPTV questions about faults come down to a typed login or a weak connection.' },
           {
             t: 'faq',
             items: [
-              { q: 'What if it stops working?', a: 'Start with the [fix table](/support/). If it is still broken, message us with the device and the time.' },
+              { q: 'What if it stops working?', a: 'Start with the [IPTV problems and fixes table](/support/). If it is still broken, message us with the device and the time.' },
               { q: 'Do you offer refunds?', a: 'We refund technical faults we cannot resolve when you report them within 5 days. The [refund policy](/refund-policy/) lists the steps.' },
               { q: 'The TV guide is empty. Is that a fault?', a: 'Usually it has not finished loading. Give it ten minutes, then refresh the playlist in the player settings and check the time zone on the device.' },
-              { q: 'Can I resell it?', a: 'Yes, through credit packages. Read about the [reseller credits](/reseller/).' },
+              { q: 'Can I resell it?', a: 'Yes, through credit packages. Read about the [IPTV reseller credits](/reseller/) or how to [resell IPTV with credit packages](/reseller/).' },
             ],
           },
         ],
       },
     ],
-    cta: { title: 'Question not answered?', text: 'Ask on WhatsApp and a person replies. You can also read [about TrendyScreen TV](/about/) or the [contact page](/contact/).', waText: 'Hi TrendyScreen TV, I have a question before I order: ', waLabel: 'Ask your question', href: '/blog/', hrefLabel: 'more tutorials' },
+    cta: { title: 'Question not answered?', text: 'If your question is not among the common IPTV questions above, ask on WhatsApp and a person replies. You can also read [about TrendyScreen TV](/about/) or the [contact page](/contact/).', waText: 'Hi TrendyScreen TV, I have a question before I order: ', waLabel: 'Ask your question', href: '/blog/', hrefLabel: 'more tutorials' },
   },
 
   about: {
     meta: 'about',
-    h1: 'About TrendyScreen TV and how our support works',
+    h1: 'Who runs TrendyScreen TV, and how help reaches you',
     lead: 'TrendyScreen TV sells IPTV subscriptions to viewers in the USA, Canada and Europe. This page says what we sell, how orders and help work, and how the name is written, so you know who you are dealing with before you message us.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'About', href: '/about/' }],
     sections: [
@@ -378,11 +380,11 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'What we sell' },
-          { t: 'p', x: 'IPTV subscriptions of 3, 6 or 12 months for one, two or three screens. Each includes 40,000+ live channels, 200,000+ movies and series, a TV guide and two login types. The [full list of features](/features/) and the [plan prices](/pricing/) are public.' },
+          { t: 'p', x: 'IPTV subscriptions of 3, 6 or 12 months for one, two or three screens. Each includes 40,000+ live channels, 200,000+ movies and series, a TV guide and two login types. The [full list of IPTV features](/features/) and the [IPTV prices](/pricing/) are public.' },
           { t: 'h2', x: 'How orders and help work' },
           { t: 'p', x: 'You reach us on WhatsApp for every step: a question, a trial, an order or a fault. There is no number to call and no ticket system. A person writes back whatever the hour, and the [contact page](/contact/) says what to put in your first message.' },
           { t: 'h2', x: 'How the name is written' },
-          { t: 'p', x: 'The name is TrendyScreen TV. You will also see TrendyScreen, Trendy Screen TV, TrendyScreenTV and TrendyScreen IPTV used for the same service at trendyscreentv.vip. Other websites may use similar names for their own businesses; we have no link with them.' },
+          { t: 'p', x: 'The name is [TrendyScreen TV](/). You will also see TrendyScreen, Trendy Screen TV, TrendyScreenTV and TrendyScreen IPTV used for the same service at trendyscreentv.vip. Other websites may use similar names for their own businesses; we have no link with them.' },
           { t: 'h2', x: 'Who writes the guides' },
           { t: 'p', x: 'The support team writes the setup and troubleshooting guides after working through the same steps on real devices. The articles in the [blog](/blog/) carry a "Support team" byline for that reason, and each shows the date it was written and updated.' },
         ],
@@ -393,7 +395,7 @@ export const pages = {
 
   contact: {
     meta: 'contact',
-    h1: 'Contact TrendyScreen TV on WhatsApp',
+    h1: 'Reach TrendyScreen TV on WhatsApp whenever the match starts',
     lead: 'The fastest way to reach TrendyScreen TV is WhatsApp, day or night. There is no phone line or ticket form. The table below shows what to write in the first message for each kind of question, so the first reply is the useful one.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Contact', href: '/contact/' }],
     sections: [
@@ -413,7 +415,8 @@ export const pages = {
               ['Reseller credits', 'Package size and expected clients', 'We confirm price and delivery'],
             ],
           },
-          { t: 'p', x: 'Installation questions are usually faster to answer from the [setup guides](/setup/), and faults from the [troubleshooting table](/support/).' },
+          { t: 'p', x: 'Installation questions are usually faster to answer from [how to set up IPTV](/setup/), and faults from the [IPTV problems and quick fixes](/support/).' },
+          { t: 'p', x: 'Quick answers on price, trial and screens sit in the [common IPTV questions on price and trial](/faq/) too.' },
           { t: 'h2', x: 'Hours' },
           { t: 'p', x: 'Support is open around the clock. A reply at 3 am may take a little longer than one at noon, but a person reads every message.' },
         ],

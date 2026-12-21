@@ -50,3 +50,10 @@
 - **CTA style:** Soft first, then direct: "Test it free first", "Run the checklist", then "See the plans"
 - **Snippet flavour:** Trial-led and question-led ("Best IPTV Subscription? Test It Free")
 - **Visual mood:** Stadium-night energy: dark petrol, coral, Space Grotesk + DM Sans, friends cheering a match
+
+## Dec 21 2026 focus keyword fix
+- Owner asked for the focus-keyword and title-uniqueness pass (FOCUS-KEYWORD-RULES.md). Done locally in this folder only; nothing committed or pushed (owner reviews BEFORE-AFTER.md first).
+- Title pattern of this site (MARKETING-DNA section 6): "TrendyScreen TV – " + focus keyword + match-day or proof hook, en dash, brand first.
+- Guides now carry `kwH2`, `kwP` and `cta` fields (guides.js) rendered by src/app/setup/[device]/page.js; posts carry `cta` (posts.js) rendered by src/app/blog/[slug]/page.js. Keep the focus keyword in them when editing a guide or post.
+- Anchor rule kept: at most one anchor per target equals the exact keyword; the others are variants or the keyword inside a longer phrase.
+- seo-review.mjs must stay at "no flags", including the cross-site title/H1/meta check; if another site's titles change later, rewrite ours again.

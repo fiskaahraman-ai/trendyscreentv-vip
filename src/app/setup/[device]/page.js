@@ -44,6 +44,8 @@ export default async function GuidePage({ params }) {
       <JsonLd data={data} />
       <PageHead crumbs={crumbs} h1={g.h1} lead={g.lead} updated={{ iso: site.updated, label: dateLabel }} />
       <Section narrow>
+        <h2>{g.kwH2}</h2>
+        <p>{g.kwP}</p>
         <h2>What to have ready</h2>
         <ul className="ts-list">{g.need.map((n, i) => <li key={i}>{rich(n)}</li>)}</ul>
       </Section>
@@ -53,14 +55,14 @@ export default async function GuidePage({ params }) {
       </Section>
       <Section narrow>
         <h2>When a step fails</h2>
-        <p>Find the step where you are stuck. Each row gives the symptom and the fix that works most often.</p>
+        <p>{rich('Find the step where you are stuck. Each row gives the symptom and the fix that works most often. A message that says the login was rejected is covered by the [IPTV login failed check](/blog/iptv-login-failed/).')}</p>
         <Table head={['Step', 'What you see', 'What to do']} rows={g.fails} caption={`Fixes for ${g.device}`} />
         <h2>What to read next</h2>
         <p>{rich(g.related)}</p>
       </Section>
       <CtaBand
         title={`Still stuck on ${g.device}?`}
-        text="Message us the model and the step you reached. Someone replies on WhatsApp, day or night."
+        text={g.cta}
         waText={`Hi TrendyScreen TV, I need help setting up on ${g.device}. I am stuck at: `}
         waLabel="Ask for help"
       />

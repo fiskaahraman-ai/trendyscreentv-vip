@@ -61,7 +61,7 @@ export default async function Post({ params }) {
       </Section>
       <CtaBand
         title="Try it on your own evening"
-        text="Request a trial login on WhatsApp and run these checks on your own TV, at the hour you really watch."
+        text={p.cta}
         waText="Hi TrendyScreen TV, I want to test it on a real match. Please send me a free trial login. I will watch on: "
         waLabel="Test it free first"
         href="/blog/"

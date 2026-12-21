@@ -8,7 +8,7 @@ export const images = [
 ];
 
 export const imageAlt = {
-  'match-night': 'Three friends cheer a touchdown on a big wall TV in a bright living room',
+  'match-night': 'Friends cheer a touchdown on a big TV during a best IPTV subscription test',
   'strip-1': 'A film projector sending a beam of light through smoke in the dark',
   'strip-2': 'An old cinema hall with a curved ceiling and a bright screen',
   'strip-3': 'Empty red cinema seats beside a lit staircase in a dark auditorium',
