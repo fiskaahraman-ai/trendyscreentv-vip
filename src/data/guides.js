@@ -4,6 +4,7 @@
 export const guides = [
   {
     key: 'firestick',
+    updated: '2026-12-18',
     device: 'Firestick and Fire TV',
     short: 'Fire TV Stick, Fire TV Cube and Fire TV sets',
     login: 'Xtream Codes or M3U in a player',
@@ -32,6 +33,7 @@ export const guides = [
   },
   {
     key: 'android-tv',
+    updated: '2026-12-18',
     device: 'Android TV and Google TV',
     short: 'Android TV, Google TV, Nvidia Shield and TV boxes',
     login: 'Xtream Codes or M3U in a player',
@@ -59,6 +61,7 @@ export const guides = [
   },
   {
     key: 'samsung-tv',
+    updated: '2026-12-18',
     device: 'Samsung Smart TV',
     short: 'Samsung Smart TVs on Tizen',
     login: 'Xtream Codes or M3U in a player',
@@ -86,6 +89,7 @@ export const guides = [
   },
   {
     key: 'lg-tv',
+    updated: '2026-12-18',
     device: 'LG Smart TV',
     short: 'LG Smart TVs on webOS',
     login: 'Xtream Codes or M3U in a player',
@@ -113,6 +117,7 @@ export const guides = [
   },
   {
     key: 'apple-tv',
+    updated: '2026-12-18',
     device: 'Apple TV',
     short: 'Apple TV 4K and Apple TV HD',
     login: 'Xtream Codes in a player',
@@ -140,6 +145,7 @@ export const guides = [
   },
   {
     key: 'mag-box',
+    updated: '2026-12-18',
     device: 'MAG box',
     short: 'MAG 3xx and MAG 4xx set-top boxes',
     login: 'Portal URL and MAC address',
@@ -167,6 +173,7 @@ export const guides = [
   },
   {
     key: 'iphone',
+    updated: '2026-12-18',
     device: 'iPhone and iPad',
     short: 'iPhone, iPad and iPod touch',
     login: 'Xtream Codes or M3U in a player',
@@ -193,6 +200,7 @@ export const guides = [
   },
   {
     key: 'android-phone',
+    updated: '2026-12-18',
     device: 'Android phone and tablet',
     short: 'Android phones and tablets',
     login: 'Xtream Codes or M3U in a player',
@@ -219,6 +227,7 @@ export const guides = [
   },
   {
     key: 'windows-pc',
+    updated: '2026-12-18',
     device: 'Windows PC',
     short: 'Windows 10 and Windows 11',
     login: 'M3U link or Xtream Codes',
@@ -246,6 +255,7 @@ export const guides = [
   },
   {
     key: 'mac',
+    updated: '2026-12-18',
     device: 'Mac',
     short: 'macOS on any Mac',
     login: 'M3U link or Xtream Codes',
